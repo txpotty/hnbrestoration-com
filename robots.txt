@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hnbrestoration.com/sitemap.xml
